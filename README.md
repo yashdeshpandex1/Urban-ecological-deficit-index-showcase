@@ -1,1 +1,1 @@
-# urban-ecological-deficit-index-showcase
+# Urban-ecological-deficit-index-showcase
